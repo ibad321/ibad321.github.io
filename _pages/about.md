@@ -22,10 +22,11 @@ Previously, I was a Research Assistant at Riphah International University, Malak
 
 ## Recent news
 
-* **2026:** Joined the PhD program in the College of Intelligence and Computing, Tianjin University.
 * **November 2026:** Paper published online at 2AI-2026.
 * **November 2026:** Brain disorder classification paper published in *Journal of Engineering* (Wiley).
+* **June 2026:** Presented at 2AI-2026, Central University of Kashmir (18–19 June).
 * **June 2026:** Paper published in *Frontiers in Immunology*.
+* **2026:** Joined the PhD program in the College of Intelligence and Computing, Tianjin University.
 * **2025:** Paper published at INMIC 2025 (IEEE Xplore).
 
 [All news →](/news/)
