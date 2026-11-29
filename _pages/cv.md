@@ -15,10 +15,10 @@ redirect_from:
 
 * PhD, College of Intelligence and Computing (2026 – present)
 * Postgraduate Diploma in Professional Ethics & Teaching Methodology, Riphah International University, Islamabad (2025 – 2026), CGPA 3.65
-* MS Software Engineering, COMSATS University Islamabad (2025), GPA 3.46 / 4.00
-* BS Software Engineering, CECOS University of IT and Emerging Sciences, Peshawar (Sep 2022), GPA 3.22 / 4.00
-* FSc Pre-Engineering, Abbottabad International Model School and College, Batkhela (Aug 2018)
-* Matric (Science), FG Public High School, Batkhela (Jun 2016)
+* MS Software Engineering, COMSATS University Islamabad (2023 – 2025), GPA 3.46 / 4.00
+* BS Software Engineering, CECOS University of IT and Emerging Sciences, Peshawar (2018 – 2022), GPA 3.22 / 4.00
+* FSc Pre-Engineering, Abbottabad International Model School and College, Batkhela (2016 – 2018)
+* Matric (Science), FG Public High School, Batkhela (2016)
 
 ## Experience
 

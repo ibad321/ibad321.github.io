@@ -22,7 +22,6 @@ Previously, I was a Research Assistant at Riphah International University, Malak
 
 ## Recent news
 
-* **November 2026:** Paper published online at 2AI-2026.
 * **November 2026:** Brain disorder classification paper published in *Journal of Engineering* (Wiley).
 * **June 2026:** Presented at 2AI-2026, Central University of Kashmir (18–19 June).
 * **June 2026:** Paper published in *Frontiers in Immunology*.

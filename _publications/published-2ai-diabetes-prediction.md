@@ -8,4 +8,4 @@ venue: "2nd International Conference on Artificial Intelligence (2AI-2026), Cent
 citation: "<strong>Ibad Ullah</strong> (2026). Deep Parallel Hybrid Models and Stacking Ensembles for Clinical Diabetes Mellitus Prediction. Presented at the 2nd International Conference on Artificial Intelligence (2AI-2026), Central University of Kashmir."
 ---
 
-Presented at 2AI-2026, 18–19 June 2026, Central University of Kashmir. Published online 26 November 2026.
+Presented at 2AI-2026, 18–19 June 2026, Central University of Kashmir. Springer proceedings, not yet published online.
