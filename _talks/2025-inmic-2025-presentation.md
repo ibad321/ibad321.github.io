@@ -7,4 +7,4 @@ venue: "INMIC 2025"
 # TODO: add location and date of the presentation from the CV (not yet provided)
 ---
 
-Presentation of the INMIC 2025 paper.
+Paper published in IEEE Xplore: "Explainable Emotion Recognition from Heart Rate Data Using Deep Learning and XGBoost".

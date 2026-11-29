@@ -11,8 +11,6 @@ redirect_from:
 
 Previously, I was a Research Assistant at Riphah International University, Malakand Campus. I also hold an MS in Software Engineering from COMSATS University Islamabad.
 
-<p><a class="button" href="/files/Ibad_Ullah_CV.pdf">Download CV (PDF)</a></p>
-
 ## Research interests
 
 * Deep learning
@@ -25,6 +23,7 @@ Previously, I was a Research Assistant at Riphah International University, Malak
 ## Recent news
 
 * **2026:** Joined the PhD program in the College of Intelligence and Computing, Tianjin University.
+* **November 2026:** Brain disorder classification paper published in *Journal of Engineering* (Wiley).
 * **June 2026:** Paper published in *Frontiers in Immunology*.
 * **2025:** Paper published at INMIC 2025 (IEEE Xplore).
 
